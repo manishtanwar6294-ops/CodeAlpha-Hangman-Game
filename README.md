@@ -1,1 +1,1 @@
-# CodeAlpha-Hangman-Game
+# Manish-Hangman-Game
